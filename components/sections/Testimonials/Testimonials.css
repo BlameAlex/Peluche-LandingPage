@@ -1,0 +1,18 @@
+.testimonials {
+  padding: var(--space-xl) var(--space-md);
+}
+
+.testimonials__inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-lg);
+  align-items: center;
+}
+
+@media (min-width: 768px) {
+  .testimonials__inner {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
