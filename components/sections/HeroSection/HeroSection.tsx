@@ -1,6 +1,6 @@
 import Image from 'next/image'
 import Button from '@/components/shared/Button/Button'
-import './HeroSection.css'
+import '../HeroSection/HeroSection.css'
 
 export default function HeroSection() {
   return (
@@ -26,9 +26,6 @@ export default function HeroSection() {
             peluche con la dignidad y el cuidado que un miembro de la familia requiere.
           </p>
           <div className="hero__ctas">
-            <a href="#booking">
-              <Button variant="primary" className="hero__cta-primary">Reservar cita</Button>
-            </a>
             <a href="#services">
               <Button variant="secondary" className="hero__cta-secondary">Ver tratamientos</Button>
             </a>
