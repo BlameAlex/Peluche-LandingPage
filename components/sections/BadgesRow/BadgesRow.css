@@ -1,0 +1,40 @@
+.badges-row {
+  background-color: var(--color-surface-container-low);
+  padding: var(--space-lg) var(--space-md);
+}
+
+.badges-row__inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-lg);
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .badges-row__inner {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.badges-row__badge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.badges-row__icon {
+  font-size: 36px;
+  color: var(--color-primary);
+}
+
+.badges-row__label {
+  font-family: var(--font-display);
+  font-size: var(--text-label-size);
+  font-weight: var(--text-label-weight);
+  letter-spacing: var(--text-label-tracking);
+  text-transform: uppercase;
+  color: var(--color-on-surface-variant);
+}
