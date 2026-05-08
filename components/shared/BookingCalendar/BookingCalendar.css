@@ -1,0 +1,86 @@
+.booking-calendar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.calendar__header {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: var(--space-sm);
+  text-align: center;
+}
+
+.calendar__weekday {
+  font-family: var(--font-display);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-on-surface-variant);
+}
+
+.calendar__grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: var(--space-sm);
+  text-align: center;
+}
+
+.calendar__day {
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-lg);
+  font-size: var(--text-body-md-size);
+  background: none;
+  border: none;
+  cursor: default;
+}
+
+.calendar__day--empty {
+  visibility: hidden;
+}
+
+.calendar__day--active {
+  cursor: pointer;
+  border: 1px solid rgba(209, 196, 185, 0.2);
+  color: var(--color-on-surface);
+  transition: background-color 0.15s ease;
+}
+
+.calendar__day--active:hover:not(:disabled) {
+  background-color: var(--color-secondary-fixed);
+}
+
+.calendar__day--past {
+  color: var(--color-surface-variant);
+  cursor: not-allowed;
+  border-color: transparent;
+}
+
+.calendar__day--selected {
+  background-color: var(--color-primary) !important;
+  color: var(--color-on-primary) !important;
+  border-color: var(--color-primary);
+}
+
+.calendar__confirm {
+  width: 100%;
+  padding: var(--space-md);
+  background-color: var(--color-secondary);
+  color: var(--color-on-secondary);
+  border: none;
+  border-radius: var(--radius-lg);
+  font-family: var(--font-display);
+  font-size: var(--text-h3-size);
+  font-weight: var(--text-h3-weight);
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+  margin-top: var(--space-md);
+}
+
+.calendar__confirm:hover {
+  opacity: 0.9;
+}
